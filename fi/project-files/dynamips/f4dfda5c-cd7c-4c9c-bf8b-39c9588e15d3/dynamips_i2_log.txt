@@ -1,0 +1,67 @@
+2025-02-11T09:10:46.558Z HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+2025-02-11T09:10:46.558Z HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 40015.
+2025-02-11T09:10:46.565Z HYPERVISOR: exec_cmd: hypervisor version 
+2025-02-11T09:10:46.566Z HYPERVISOR: exec_cmd: hypervisor working_dir /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips 
+2025-02-11T09:10:46.566Z GENERAL: working_dir=/media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips
+2025-02-11T09:10:46.566Z HYPERVISOR: exec_cmd: hypervisor working_dir /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/f4dfda5c-cd7c-4c9c-bf8b-39c9588e15d3 
+2025-02-11T09:10:46.567Z GENERAL: working_dir=/media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/f4dfda5c-cd7c-4c9c-bf8b-39c9588e15d3
+2025-02-11T09:10:46.567Z HYPERVISOR: exec_cmd: vm create R2 2 c2691 
+2025-02-11T09:10:46.568Z VM: VM R2 created.
+2025-02-11T09:10:46.568Z HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5002 
+2025-02-11T09:10:46.568Z HYPERVISOR: exec_cmd: c2691 get_mac_addr R2 
+2025-02-11T09:10:46.568Z HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+2025-02-11T09:10:46.568Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:10:46.569Z HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60bcf9f8 
+2025-02-11T09:10:46.569Z HYPERVISOR: exec_cmd: vm set_ios R2 /home/fady/GNS3/images/IOS/c2691-adventerprisek9-mz.124-15.T14.image 
+2025-02-11T09:10:46.569Z HYPERVISOR: exec_cmd: c2691 set_mac_addr R2 c002.4d7b.0000 
+2025-02-11T09:10:46.570Z HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+2025-02-11T09:10:46.570Z HYPERVISOR: exec_cmd: vm set_ram R2 192 
+2025-02-11T09:10:47.541Z HYPERVISOR: exec_cmd: nio create_udp udp-b3901d3b-ab00-4dfe-b27a-502e52778e6a 10004 127.0.0.1 10005 
+2025-02-11T09:10:47.750Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-b3901d3b-ab00-4dfe-b27a-502e52778e6a 
+2025-02-11T09:10:47.750Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:10:48.068Z HYPERVISOR: exec_cmd: nio create_udp udp-1b9b6d93-81bd-4c4e-9f34-ba2faf8edce1 10014 127.0.0.1 10015 
+2025-02-11T09:10:48.069Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-1b9b6d93-81bd-4c4e-9f34-ba2faf8edce1 
+2025-02-11T09:10:48.070Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:11:06.418Z HYPERVISOR: exec_cmd: vm create Ghost 0 c2691 
+2025-02-11T09:11:06.457Z VM: VM Ghost created.
+2025-02-11T09:11:06.459Z HYPERVISOR: exec_cmd: vm set_ios Ghost /home/fady/GNS3/images/IOS/c2691-adventerprisek9-mz.124-15.T14.image 
+2025-02-11T09:11:06.460Z HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+2025-02-11T09:11:06.461Z HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/c2691-adventerprisek9-mz.124-15.T14.image-192.ghost 
+2025-02-11T09:11:06.462Z HYPERVISOR: exec_cmd: vm set_ram Ghost 192 
+2025-02-11T09:11:06.463Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2025-02-11T09:11:06.543Z HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+2025-02-11T09:11:06.543Z HYPERVISOR: exec_cmd: vm start Ghost 
+2025-02-11T09:11:10.945Z HYPERVISOR: exec_cmd: vm get_status Ghost 
+2025-02-11T09:11:10.945Z HYPERVISOR: exec_cmd: vm stop Ghost 
+2025-02-11T09:11:11.002Z VM: VM Ghost shutdown.
+2025-02-11T09:11:11.003Z HYPERVISOR: exec_cmd: vm extract_config Ghost 
+2025-02-11T09:11:11.003Z HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+2025-02-11T09:11:11.003Z VM: VM Ghost destroyed.
+2025-02-11T09:11:11.005Z HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+2025-02-11T09:11:11.006Z HYPERVISOR: exec_cmd: vm set_ghost_file R2 /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/c2691-adventerprisek9-mz.124-15.T14.image-192.ghost 
+2025-02-11T09:11:11.006Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:11:11.007Z HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+2025-02-11T09:11:11.008Z HYPERVISOR: exec_cmd: vm start R2 
+2025-02-11T09:11:41.224Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2025-02-11T09:11:41.515Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2025-02-11T09:57:42.917Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:57:42.922Z HYPERVISOR: exec_cmd: vm stop R2 
+2025-02-11T09:57:43.249Z VM: VM R2 shutdown.
+2025-02-11T09:57:43.250Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2025-02-11T09:58:04.017Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T09:58:04.017Z HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R2 0 1 
+2025-02-11T09:58:04.018Z HYPERVISOR: exec_cmd: nio delete udp-1b9b6d93-81bd-4c4e-9f34-ba2faf8edce1 
+2025-02-11T09:58:32.931Z HYPERVISOR: exec_cmd: nio create_udp udp-b8a9fae8-2a41-462a-83ae-3af2900cff31 10014 127.0.0.1 10015 
+2025-02-11T09:58:32.932Z HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 1 udp-b8a9fae8-2a41-462a-83ae-3af2900cff31 
+2025-02-11T09:58:32.933Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T10:02:54.905Z HYPERVISOR: exec_cmd: vm set_ios R2 /home/fady/GNS3/images/IOS/c2691-adventerprisek9-mz.124-15.T14.image 
+2025-02-11T10:03:55.016Z HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+2025-02-11T10:03:55.018Z HYPERVISOR: exec_cmd: vm set_ghost_file R2 /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/c2691-adventerprisek9-mz.124-15.T14.image-192.ghost 
+2025-02-11T10:03:55.018Z HYPERVISOR: exec_cmd: vm get_status R2 
+2025-02-11T10:03:55.019Z HYPERVISOR: exec_cmd: vm set_config R2 configs/i2_startup-config.cfg 
+2025-02-11T10:03:55.024Z HYPERVISOR: exec_cmd: vm start R2 
+2025-02-11T10:04:25.233Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2025-02-11T10:04:25.647Z HYPERVISOR: exec_cmd: vm extract_config R2 
+2025-02-11T10:44:42.318Z HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+2025-02-11T10:44:42.319Z HYPERVISOR: exec_cmd: vm set_ghost_file R2 /media/fady/MiNa/fnct/graduation/network/topolgy/fi/project-files/dynamips/c2691-adventerprisek9-mz.124-15.T14.image-192.ghost 
+2025-02-11T10:44:42.319Z HYPERVISOR: exec_cmd: vm get_status R2 
