@@ -1,0 +1,184 @@
+<div class="container mt-4">
+    <div class="row">
+        <div class="col-md-3">
+        </div>
+        
+        <div class="col-md-9">
+            <!-- System Control Card -->
+            <div class="card mb-4">
+                <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">Anomaly Detection Control</h5>
+                    <span id="pidStatus" class="badge bg-light text-dark">
+                       {{#if systemStatus.running}} PID: {{systemStatus.pid}}{{else}}N/A{{/if}}
+                    </span>
+                </div>
+                <div class="card-body">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <dl class="row mb-0">
+                                <dt class="col-sm-4">Current Status:</dt>
+                                <dd class="col-sm-8">
+                                    <span id="currentStatus" class="badge {{#if systemStatus.running}}bg-success{{else}}bg-danger{{/if}}">{{#if systemStatus.running}}ACTIVE{{else}}INACTIVE{{/if}}</span>
+                                </dd>
+                                
+                                <!-- Uptime Display -->
+                                <dt class="col-sm-4">Uptime:</dt>
+                                <dd class="col-sm-8" id="uptime">
+                                    {{#if systemStatus.running}}{{formatDuration systemStatus.lastUpdate}}{{else}}INACTIVE{{/if}}
+                                </dd>
+                            </dl>
+                        </div>
+                        
+                        <div class="col-md-4 text-end">
+                            <button 
+                                id="toggleButton" 
+                                class="btn btn-lg {{#if systemStatus.running}}btn-danger{{else}}btn-success{{/if}}"
+                                data-action="{{#if systemStatus.running}}stop{{else}}start{{/if}}"
+                            >
+                                <i class="bi bi-power"></i>
+                                {{#if systemStatus.running}}Stop Detection{{else}}Start Detection{{/if}}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Snort Configuration Card -->
+            <div class="card mt-4">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Snort Configuration</h5>
+                </div>
+                <div class="card-body">
+                    <form id="settingsForm" method="post" action="/settings/config" class="row g-3">
+                        <div class="col-md-4">
+                            <label for="snortInterface" class="form-label">Snort Interface/IP</label>
+                            <input type="text" id="snortInterface" name="snort_interface"
+                                   value="{{config.snort_interface}}" class="form-control"/>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="snortRulesPath" class="form-label">Snort Rules Path</label>
+                            <input type="text" id="snortRulesPath" name="snort_rules_path"
+                                   value="{{config.snort_rules_path}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="snortOutputDir" class="form-label">Snort Output Dir</label>
+                            <input type="text" id="snortOutputDir" name="snort_output_dir"
+                                   value="{{config.snort_output_dir}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="snortQueueFile" class="form-label">Snort Alert File</label>
+                            <input type="text" id="snortQueueFile" name="snort_queue_file"
+                                   value="{{config.snort_queue_file}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="mongoUri" class="form-label">MongoDB URI</label>
+                            <input type="text" id="mongoUri" name="mongo_uri"
+                                   value="{{config.mongo_uri}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="dbName" class="form-label">Database Name</label>
+                            <input type="text" id="dbName" name="db_name"
+                                   value="{{config.db_name}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="trafficColl" class="form-label">Traffic Collection</label>
+                            <input type="text" id="trafficColl" name="traffic_collection"
+                                   value="{{config.traffic_collection}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="alertsColl" class="form-label">Alerts Collection</label>
+                            <input type="text" id="alertsColl" name="alerts_collection"
+                                   value="{{config.alerts_collection}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="batchSize" class="form-label">Batch Size</label>
+                            <input type="number" id="batchSize" name="batch_size"
+                                   value="{{config.batch_size}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="maxWorkers" class="form-label">Max Workers</label>
+                            <input type="number" id="maxWorkers" name="max_workers"
+                                   value="{{config.max_workers}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="bufferSize" class="form-label">Buffer Size</label>
+                            <input type="number" id="bufferSize" name="buffer_size"
+                                   value="{{config.buffer_size}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="homeNet" class="form-label">Home Network</label>
+                            <input type="text" id="homeNet" name="home_net"
+                                   value="{{config.home_net}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="externalNet" class="form-label">External Network</label>
+                            <input type="text" id="externalNet" name="external_net"
+                                   value="{{config.external_net}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="rulePaths" class="form-label">Rule Path(s)</label>
+                            <input type="text" id="rulePaths" name="rule_paths"
+                                   value="{{config.rule_paths}}" placeholder="comma-separated"
+                                   class="form-control"/>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="customRules" class="form-label">Custom Rule(s)</label>
+                            <input type="text" id="customRules" name="custom_rules"
+                                   value="{{config.custom_rules}}" placeholder="comma-separated"
+                                   class="form-control"/>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="daqMode" class="form-label">DAQ Mode</label>
+                            <input type="text" id="daqMode" name="daq_mode"
+                                   value="{{config.daq_mode}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-3 form-check">
+                            <input class="form-check-input" type="checkbox" id="pcapCapture" name="pcap_capture"
+                                   {{#if config.pcap_capture}}checked{{/if}}/>
+                            <label class="form-check-label" for="pcapCapture">PCAP Capture</label>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="pcapDir" class="form-label">PCAP Directory</label>
+                            <input type="text" id="pcapDir" name="pcap_dir"
+                                   value="{{config.pcap_dir}}" class="form-control"/>
+                        </div>
+                        <div class="col-md-3">
+                            <label for="adsMode" class="form-label">ADS Mode</label>
+                            <select id="adsMode" name="ads_mode" class="form-select">
+                                <option value="detection" {{#if (eq config.ads_mode 'detection')}}selected{{/if}}>
+                                    detection
+                                </option>
+                                <option value="prevention" {{#if (eq config.ads_mode 'prevention')}}selected{{/if}}>
+                                    prevention
+                                </option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="mode" class="form-label">Mode</label>
+                            <select id="mode" name="mode" class="form-select">
+                                <option value="snort"    {{#if (eq config.mode 'snort')}}selected{{/if}}>snort</option>
+                                <option value="ads"      {{#if (eq config.mode 'ads')}}selected{{/if}}>ads</option>
+                                <option value="both"     {{#if (eq config.mode 'both')}}selected{{/if}}>both</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label for="snortArgs" class="form-label">Extra Snort Args</label>
+                            <input type="text" id="snortArgs" name="snort_args"
+                                   value="{{config.snort_args}}" placeholder="e.g. -- -A console -U"
+                                   class="form-control"/>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Save Settings</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Include the JavaScript file -->
+<script src="/js/setting.js"></script>
+
+

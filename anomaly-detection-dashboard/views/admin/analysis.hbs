@@ -1,0 +1,794 @@
+<div class="container-fluid">
+    <!-- Dashboard Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2>Security Operations Center Dashboard</h2>
+                <div class="d-flex gap-3">
+                    <select id="timeRange" class="form-select">
+                        <option value="1h">Last Hour</option>
+                        <option value="6h">Last 6 Hours</option>
+                        <option value="12h">Last 12 Hours</option>
+                        <option value="24h" selected>Last 24 Hours</option>
+                        <option value="7d">Last 7 Days</option>
+                        <option value="30d">Last 30 Days</option>
+                        <option value="all">All Time</option>
+                    </select>
+                    <button id="refreshBtn" class="btn btn-primary">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   
+    <!-- Summary Metrics -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <h6 class="card-title">Total Traffic</h6>
+                    <h2 id="totalTraffic" class="mb-0">-</h2>
+                    <small id="trafficTrend"></small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-danger text-white">
+                <div class="card-body">
+                    <h6 class="card-title">Active Attacks</h6>
+                    <h2 id="activeAttacks" class="mb-0">-</h2>
+                    <small id="attackTrend"></small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-warning text-dark">
+                <div class="card-body">
+                    <h6 class="card-title">Unique Attackers</h6>
+                    <h2 id="uniqueAttackers" class="mb-0">-</h2>
+                    <small id="attackersTrend"></small>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <h6 class="card-title">Network Load</h6>
+                    <h2 id="networkLoad" class="mb-0">-</h2>
+                    <small id="loadTrend"></small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Charts -->
+    <div class="row mb-4">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Network Traffic Overview</h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="trafficOverview"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Attack Types Distribution</h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="attackTypes"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Threat Table -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">Traffic Analysis</h5>
+                    <select id="timeRangeSelect" class="form-select form-select-sm" style="width: auto;">
+                        <option value="1h">Last 1 Hour</option>
+                        <option value="6h">Last 6 Hours</option>
+                        <option value="12h">Last 12 Hours</option>
+                        <option value="24h">Last 24 Hours</option>
+                        <option value="7d">Last 7 Days</option>
+                        <option value="30d">Last 30 Days</option>
+                        <option value="all">All Time</option>
+                    </select>
+                </div>
+                <div class="card-body">
+                    <!-- Traffic Patterns -->
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="card-title mb-0">Daily Traffic Patterns</h5>
+                                </div>
+                                <div class="card-body">
+                                    <canvas id="dailyPatterns"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="card-title mb-0">Weekly Traffic Distribution</h5>
+                                </div>
+                                <div class="card-body">
+                                    <canvas id="weeklyDistribution"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Detailed Traffic Analysis -->
+                    <div class="row mt-4">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h5 class="card-title mb-0">Detailed Traffic Analysis</h5>
+                                </div>
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-hover" id="trafficDetailsTable">
+                                            <thead>
+                                                <tr>
+                                                    <th>Time</th>
+                                                    <th>Source IP</th>
+                                                    <th>Destination IP</th>
+                                                    <th>Protocol</th>
+                                                    <th>Type</th>
+                                                    <th>Bytes/s</th>
+                                                    <th>Packets/s</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="trafficDetailsBody">
+                                                <!-- Will be populated by JavaScript -->
+                                            </tbody>
+                                        </table>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <div class="pagination-info"></div>
+                                            <nav aria-label="Traffic data navigation">
+                                                <ul class="pagination" id="trafficPagination"></ul>
+                                            </nav>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Threat Details Modal -->
+<div class="modal fade" id="threatModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="threatModalLabel">Threat Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="threatModalBody">
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+ <!-- File Upload Section -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Upload Traffic Data for Analysis</h5>
+                </div>
+                <div class="card-body">
+                    <form id="uploadForm" action="/analysis/detect" method="post" enctype="multipart/form-data" class="d-flex align-items-center gap-3">
+                        <div class="flex-grow-1">
+                            <input type="file" class="form-control" id="fileInput" name="file" accept=".csv,.json" required>
+                            <div class="form-text">Upload .csv or .json traffic capture files for analysis</div>
+                        </div>
+                        <button type="submit" class="btn btn-success">
+                            <i class="fas fa-upload me-1"></i> Analyze
+                        </button>
+                    </form>
+                    <div id="uploadStatus" class="mt-3 d-none">
+                        <div class="progress">
+                            <div id="uploadProgressBar" class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%"></div>
+                        </div>
+                        <div id="uploadMessage" class="mt-2 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Analysis Results -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">Custom Analysis Results</h5>
+                    <button id="refreshAnalysisBtn" class="btn btn-sm btn-primary">
+                        <i class="fas fa-sync-alt"></i> Refresh
+                    </button>
+                </div>
+                <div class="card-body">
+                    <div id="loadingAnalyses" class="text-center">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p class="mt-2">Loading analysis results...</p>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover" id="analysesTable">
+                            <thead>
+                                <tr>
+                                    <th>Date/Time</th>
+                                    <th>Filename</th>
+                                    <th>Status</th>
+                                    <th>Records</th>
+                                    <th>Anomalies</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="analysesTableBody">
+                                <!-- Will be populated by JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+z<!-- Analysis Details Modal -->
+<div class="modal fade" id="analysisModal" tabindex="-1">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Analysis Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div id="modalLoading" class="text-center">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p>Loading analysis details...</p>
+                </div>
+                <div id="modalContent" class="d-none">
+                    <!-- Analysis Information -->
+                    <div class="mb-4">
+                        <h6 class="border-bottom pb-2">Analysis Information</h6>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <p><strong>Filename:</strong> <span id="analysisFilename"></span></p>
+                            </div>
+                            <div class="col-md-4">
+                                <p><strong>Date:</strong> <span id="analysisDate"></span></p>
+                            </div>
+                            <div class="col-md-4">
+                                <p><strong>Status:</strong> <span id="analysisStatus"></span></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Analysis Summary -->
+                    <div class="mb-4">
+                        <h6 class="border-bottom pb-2">Summary</h6>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="card bg-primary text-white">
+                                    <div class="card-body text-center">
+                                        <h3 id="totalRecords">-</h3>
+                                        <p class="mb-0">Total Records</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card bg-danger text-white">
+                                    <div class="card-body text-center">
+                                        <h3 id="totalAnomalies">-</h3>
+                                        <p class="mb-0">Anomalies Detected</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card bg-warning text-white">
+                                    <div class="card-body text-center">
+                                        <h3 id="anomalyPercentage">-</h3>
+                                        <p class="mb-0">Anomaly Percentage</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Attack Types Chart -->
+                        <div class="row mt-3">
+                            <div class="col-md-12">
+                                <div class="card">
+                                    <div class="card-body">
+                                        <h6 class="card-title">Attack Type Distribution</h6>
+                                        <canvas id="attackTypeChart" height="200"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Anomalies Table -->
+                    <div>
+                        <h6 class="border-bottom pb-2">Detected Anomalies</h6>
+                        <div class="table-responsive">
+                            <table class="table table-sm table-hover" id="anomaliesTable">
+                                <thead>
+                                    <tr>
+                                        <th>Source IP</th>
+                                        <th>Destination IP</th>
+                                        <th>Protocol</th>
+                                        <th>Attack Type</th>
+                                        <th>Timestamp</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="anomaliesTableBody">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                            <div id="anomaliesPagination" class="d-flex justify-content-center mt-3">
+                                <!-- Pagination will be added by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a id="downloadResultsBtn" href="#" class="btn btn-success">
+                    <i class="fas fa-download"></i> Download Results
+                </a>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Load analyses when page loads
+    loadCustomAnalyses();
+    
+    // Add refresh button event listener
+    document.getElementById('refreshAnalysisBtn').addEventListener('click', loadCustomAnalyses);
+    
+    // Handle file upload form
+    const uploadForm = document.getElementById('uploadForm');
+    const uploadStatus = document.getElementById('uploadStatus');
+    const uploadProgressBar = document.getElementById('uploadProgressBar');
+    const uploadMessage = document.getElementById('uploadMessage');
+    
+    uploadForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(this);
+        const xhr = new XMLHttpRequest();
+        
+        // Show upload status
+        uploadStatus.classList.remove('d-none');
+        uploadProgressBar.style.width = '0%';
+        uploadMessage.innerHTML = 'Uploading file...';
+        uploadMessage.className = 'mt-2 text-center text-primary';
+        
+        xhr.open('POST', uploadForm.action);
+        
+        xhr.upload.addEventListener('progress', function(e) {
+            if (e.lengthComputable) {
+                const percentComplete = Math.round((e.loaded / e.total) * 100);
+                uploadProgressBar.style.width = percentComplete + '%';
+                uploadProgressBar.setAttribute('aria-valuenow', percentComplete);
+                
+                if (percentComplete === 100) {
+                    uploadMessage.innerHTML = 'Processing data...';
+                }
+            }
+        });
+        
+        xhr.addEventListener('load', function() {
+            if (xhr.status === 200) {
+                try {
+                    const response = JSON.parse(xhr.responseText);
+                    
+                    if (response.status === 'success') {
+                        uploadMessage.innerHTML = 'Analysis completed successfully!';
+                        uploadMessage.className = 'mt-2 text-center text-success';
+                        
+                        // Reload analyses
+                        loadCustomAnalyses();
+                    } else {
+                        uploadMessage.innerHTML = 'Error: ' + (response.error || 'Unknown error');
+                        uploadMessage.className = 'mt-2 text-center text-danger';
+                    }
+                } catch (error) {
+                    uploadMessage.innerHTML = 'Error parsing response';
+                    uploadMessage.className = 'mt-2 text-center text-danger';
+                }
+            } else {
+                uploadMessage.innerHTML = 'Server error: ' + xhr.status;
+                uploadMessage.className = 'mt-2 text-center text-danger';
+            }
+            
+            // Hide progress after 3 seconds
+            setTimeout(function() {
+                uploadStatus.classList.add('d-none');
+                // Reset form
+                uploadForm.reset();
+            }, 3000);
+        });
+        
+        xhr.addEventListener('error', function() {
+            uploadMessage.innerHTML = 'Upload failed!';
+            uploadMessage.className = 'mt-2 text-center text-danger';
+        });
+        
+        xhr.send(formData);
+    });
+});
+
+function loadCustomAnalyses() {
+    const loadingElement = document.getElementById('loadingAnalyses');
+    const tableBody = document.getElementById('analysesTableBody');
+    
+    // Show loading animation
+    loadingElement.style.display = 'block';
+    tableBody.innerHTML = '';
+    
+    fetch('/analysis/list')
+        .then(response => response.json())
+        .then(data => {
+            // Hide loading animation
+            loadingElement.style.display = 'none';
+            
+            if (data.status === 'success' && data.analyses && data.analyses.length > 0) {
+                data.analyses.forEach(analysis => {
+                    const tr = document.createElement('tr');
+                    
+                    const recordCount = analysis.summary?.total_records || 0;
+                    const anomalyCount = analysis.summary?.anomalies_detected || 0;
+                    
+                    tr.innerHTML = `
+                        <td>${new Date(analysis.timestamp).toLocaleString()}</td>
+                        <td>${analysis.filename}</td>
+                        <td><span class="badge ${analysis.status === 'success' ? 'bg-success' : 'bg-danger'}">${analysis.status || 'Unknown'}</span></td>
+                        <td>${recordCount}</td>
+                        <td>${anomalyCount}</td>
+                        <td>
+                            <button class="btn btn-sm btn-primary view-btn" data-id="${analysis._id}">
+                                <i class="fas fa-eye"></i> View
+                            </button>
+                            <a href="/analysis/results/${analysis._id}/download" class="btn btn-sm btn-success">
+                                <i class="fas fa-download"></i> Download
+                            </a>
+                        </td>
+                    `;
+                    
+                    tableBody.appendChild(tr);
+                });
+                
+                // Add event listeners to view buttons
+                document.querySelectorAll('.view-btn').forEach(button => {
+                    button.addEventListener('click', function() {
+                        const analysisId = this.getAttribute('data-id');
+                        viewAnalysisDetails(analysisId);
+                    });
+                });
+            } else {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="6" class="text-center">No analyses found</td>
+                    </tr>
+                `;
+            }
+        })
+        .catch(error => {
+            console.error('Error loading analyses:', error);
+            loadingElement.style.display = 'none';
+            tableBody.innerHTML = `
+                <tr>
+                    <td colspan="6" class="text-center text-danger">Error loading analyses: ${error.message}</td>
+                </tr>
+            `;
+        });
+}
+
+function viewAnalysisDetails(analysisId) {
+    const modal = new bootstrap.Modal(document.getElementById('analysisModal'));
+    const modalLoading = document.getElementById('modalLoading');
+    const modalContent = document.getElementById('modalContent');
+    
+    // Update download button
+    document.getElementById('downloadResultsBtn').href = `/analysis/results/${analysisId}/download`;
+    
+    // Reset and show modal
+    modalLoading.classList.remove('d-none');
+    modalContent.classList.add('d-none');
+    modal.show();
+    
+    // Fetch analysis details
+    fetch(`/analysis/results/${analysisId}`)
+        .then(response => response.json())
+        .then(data => {
+            if (data.status === 'success' && data.analysis) {
+                const analysis = data.analysis;
+                
+                // Update analysis information
+                document.getElementById('analysisFilename').textContent = analysis.filename || 'Unknown';
+                document.getElementById('analysisDate').textContent = new Date(analysis.timestamp).toLocaleString();
+                document.getElementById('analysisStatus').textContent = analysis.status || 'Unknown';
+                
+                // Update summary information
+                const recordCount = analysis.summary?.total_records || 0;
+                const anomalyCount = analysis.summary?.anomalies_detected || 0;
+                const percentage = recordCount > 0 ? ((anomalyCount / recordCount) * 100).toFixed(2) + '%' : '0%';
+                
+                document.getElementById('totalRecords').textContent = recordCount;
+                document.getElementById('totalAnomalies').textContent = anomalyCount;
+                document.getElementById('anomalyPercentage').textContent = percentage;
+                
+                // Create attack type chart if we have attack types
+                if (analysis.summary?.attack_types) {
+                    createAttackTypeChart(analysis.summary.attack_types);
+                }
+                
+                // Populate anomalies table
+                populateAnomaliesTable(analysis.results || []);
+                
+                // Hide loading, show content
+                modalLoading.classList.add('d-none');
+                modalContent.classList.remove('d-none');
+            } else {
+                console.error('Error loading analysis details');
+                modalLoading.innerHTML = `
+                    <div class="alert alert-danger">
+                        Error loading analysis details: ${data.error || 'Unknown error'}
+                    </div>
+                `;
+            }
+        })
+        .catch(error => {
+            console.error('Error loading analysis details:', error);
+            modalLoading.innerHTML = `
+                <div class="alert alert-danger">
+                    Error loading analysis details: ${error.message}
+                </div>
+            `;
+        });
+}
+
+function createAttackTypeChart(attackTypes) {
+    const ctx = document.getElementById('attackTypeChart').getContext('2d');
+    
+    // Convert attack types object to arrays for chart
+    const labels = Object.keys(attackTypes);
+    const data = Object.values(attackTypes);
+    
+    // Destroy existing chart if any
+    if (window.attackChart) {
+        window.attackChart.destroy();
+    }
+    
+    // Create new chart
+    window.attackChart = new Chart(ctx, {
+        type: 'pie',
+        data: {
+            labels: labels,
+            datasets: [{
+                data: data,
+                backgroundColor: [
+                    '#dc3545', // red
+                    '#fd7e14', // orange
+                    '#ffc107', // yellow
+                    '#28a745', // green
+                    '#17a2b8', // teal
+                    '#6f42c1', // purple
+                    '#e83e8c', // pink
+                    '#343a40', // dark
+                    '#007bff', // primary
+                    '#6c757d'  // secondary
+                ]
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'right'
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            const label = context.label || '';
+                            const value = context.raw;
+                            const total = context.dataset.data.reduce((a, b) => a + b, 0);
+                            const percentage = Math.round((value / total) * 100);
+                            return `${label}: ${value} (${percentage}%)`;
+                        }
+                    }
+                }
+            }
+        }
+    });
+}
+
+function populateAnomaliesTable(results) {
+    const tableBody = document.getElementById('anomaliesTableBody');
+    const paginationElement = document.getElementById('anomaliesPagination');
+    
+    // Clear table
+    tableBody.innerHTML = '';
+    paginationElement.innerHTML = '';
+    
+    // Filter to show only anomalies
+    const anomalies = results.filter(record => record.anomaly_status === "Anomalous");
+    
+    if (anomalies.length === 0) {
+        tableBody.innerHTML = `
+            <tr>
+                <td colspan="6" class="text-center">No anomalies detected</td>
+            </tr>
+        `;
+        return;
+    }
+    
+    // Pagination setup
+    const itemsPerPage = 10;
+    const pageCount = Math.ceil(anomalies.length / itemsPerPage);
+    let currentPage = 1;
+    
+    // Function to display items for current page
+    function displayItems(page) {
+        const start = (page - 1) * itemsPerPage;
+        const end = start + itemsPerPage;
+        const pageItems = anomalies.slice(start, end);
+        
+        tableBody.innerHTML = '';
+        
+        pageItems.forEach(item => {
+            const tr = document.createElement('tr');
+            tr.innerHTML = `
+                <td>${item.src_ip || 'N/A'}</td>
+                <td>${item.dst_ip || 'N/A'}</td>
+                <td>${item.protocol || 'N/A'}</td>
+                <td>${item.attack_prediction || 'Unknown'}</td>
+                <td>${new Date(item.timestamp).toLocaleString()}</td>
+            `;
+            
+            tableBody.appendChild(tr);
+        });
+    }
+    
+    // Create pagination controls
+    function setupPagination() {
+        paginationElement.innerHTML = '';
+        
+        if (pageCount <= 1) {
+            return;
+        }
+        
+        const ul = document.createElement('ul');
+        ul.className = 'pagination';
+        
+        // Previous button
+        const prevLi = document.createElement('li');
+        prevLi.className = 'page-item';
+        prevLi.innerHTML = '<a class="page-link" href="#">Previous</a>';
+        prevLi.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (currentPage > 1) {
+                currentPage--;
+                displayItems(currentPage);
+                updateActivePageButton();
+            }
+        });
+        ul.appendChild(prevLi);
+        
+        // Page buttons
+        for (let i = 1; i <= pageCount; i++) {
+            const li = document.createElement('li');
+            li.className = 'page-item' + (i === currentPage ? ' active' : '');
+            li.innerHTML = `<a class="page-link" href="#">${i}</a>`;
+            li.addEventListener('click', function(e) {
+                e.preventDefault();
+                currentPage = i;
+                displayItems(currentPage);
+                updateActivePageButton();
+            });
+            ul.appendChild(li);
+        }
+        
+        // Next button
+        const nextLi = document.createElement('li');
+        nextLi.className = 'page-item';
+        nextLi.innerHTML = '<a class="page-link" href="#">Next</a>';
+        nextLi.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (currentPage < pageCount) {
+                currentPage++;
+                displayItems(currentPage);
+                updateActivePageButton();
+            }
+        });
+        ul.appendChild(nextLi);
+        
+        paginationElement.appendChild(ul);
+    }
+    
+    // Update active page button
+    function updateActivePageButton() {
+        const pageItems = paginationElement.querySelectorAll('.page-item');
+        pageItems.forEach((item, index) => {
+            // Skip first and last items (prev/next buttons)
+            if (index === 0 || index === pageItems.length - 1) {
+                return;
+            }
+            
+            if (index === currentPage) {
+                item.classList.add('active');
+            } else {
+                item.classList.remove('active');
+            }
+        });
+    }
+    
+    // Initial setup
+    displayItems(currentPage);
+    setupPagination();
+}
+</script>
+
+<!-- Custom Styles -->
+<style>
+    .card {
+        box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+        margin-bottom: 1rem;
+    }
+    
+    .card-body {
+        padding: 1.25rem;
+    }
+    
+    canvas {
+        max-width: 100%;
+        height: auto !important;
+    }
+    
+    .table th {
+        font-weight: 600;
+    }
+    
+    .trend-up {
+        color: #28a745;
+    }
+    
+    .trend-down {
+        color: #dc3545;
+    }
+    
+    .modal-lg {
+        max-width: 900px;
+    }
+</style>
+<!-- Required Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script><!-- download-->
+<script src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/js/all.min.js"></script>
+<script src="/js/analysis.js"></script>
+<script src="/js/custom-analysis.js"></script>
