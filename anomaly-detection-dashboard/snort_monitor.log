@@ -1,0 +1,1695 @@
+2025-04-24 17:16:36,669 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:16:36,679 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:16:36,682 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:16:36,688 - INFO - Started tcpdump process successfully
+2025-04-24 17:16:36,689 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:37,694 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:38,697 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:39,700 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:40,702 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:41,705 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:42,709 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:43,711 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:44,714 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:45,716 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:46,719 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:47,720 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:48,721 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:49,723 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:50,725 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:51,729 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:52,730 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:53,732 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:54,734 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:55,737 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:56,740 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:57,742 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:58,743 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:16:59,745 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:00,747 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:01,748 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:02,750 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:03,751 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:04,753 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:05,754 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:06,757 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:07,760 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:08,761 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:09,762 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:10,765 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:11,769 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:12,772 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:13,774 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:14,778 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:15,781 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:16,782 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:17,783 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:18,785 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:19,789 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:20,792 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:21,795 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:22,797 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:23,798 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:24,799 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:25,801 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:26,807 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:27,813 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:28,816 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:29,817 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:30,819 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:31,822 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:32,824 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:33,828 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:34,830 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:17:35,507 - INFO - Monitoring task cancelled
+2025-04-24 17:19:47,380 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:19:47,389 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:19:47,394 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:19:47,403 - INFO - Started tcpdump process successfully
+2025-04-24 17:19:47,407 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:48,411 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:49,413 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:50,416 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:51,418 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:52,420 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:53,422 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:54,425 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:55,428 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:56,430 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:57,433 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:58,435 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:19:59,437 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:00,440 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:01,443 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:02,448 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:02,605 - INFO - Monitoring task cancelled
+2025-04-24 17:20:11,279 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:20:11,294 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:20:11,299 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:20:11,311 - INFO - Started tcpdump process successfully
+2025-04-24 17:20:11,314 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:12,317 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:13,320 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:14,321 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:15,324 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:16,327 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:17,330 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:18,334 - ERROR - Error in monitoring loop: cannot access local variable 'current_time' where it is not associated with a value
+2025-04-24 17:20:18,699 - INFO - Monitoring task cancelled
+2025-04-24 17:26:20,497 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:26:20,517 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:26:20,521 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:26:20,526 - INFO - Started tcpdump process successfully
+2025-04-24 17:26:22,679 - INFO - Processing batch of 1 entries
+2025-04-24 17:26:22,681 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:26:31,572 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:31,707 - INFO - Using latest alert timestamp from MongoDB: 2025-04-23 17:23:23
+2025-04-24 17:26:32,207 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb60
+2025-04-24 17:26:32,209 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,210 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:1151
+2025-04-24 17:26:32,210 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,212 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb61
+2025-04-24 17:26:32,213 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,215 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:10009
+2025-04-24 17:26:32,215 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,217 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb62
+2025-04-24 17:26:32,218 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,219 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:4126
+2025-04-24 17:26:32,220 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,221 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb63
+2025-04-24 17:26:32,222 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,223 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:57294
+2025-04-24 17:26:32,224 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,226 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb64
+2025-04-24 17:26:32,227 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,228 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:2099
+2025-04-24 17:26:32,228 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,230 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb65
+2025-04-24 17:26:32,231 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,232 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:1107
+2025-04-24 17:26:32,232 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,234 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb66
+2025-04-24 17:26:32,235 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,236 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:49167
+2025-04-24 17:26:32,236 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,238 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb67
+2025-04-24 17:26:32,239 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,240 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:563
+2025-04-24 17:26:32,240 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,242 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb68
+2025-04-24 17:26:32,243 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,243 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:3372
+2025-04-24 17:26:32,244 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,245 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb69
+2025-04-24 17:26:32,247 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,247 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:2119
+2025-04-24 17:26:32,249 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,251 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6a
+2025-04-24 17:26:32,253 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,254 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:4224
+2025-04-24 17:26:32,255 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,257 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6b
+2025-04-24 17:26:32,258 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,260 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:1122
+2025-04-24 17:26:32,261 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,263 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6c
+2025-04-24 17:26:32,265 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,267 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:2998
+2025-04-24 17:26:32,269 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,271 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6d
+2025-04-24 17:26:32,272 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,273 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:60020
+2025-04-24 17:26:32,273 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,275 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6e
+2025-04-24 17:26:32,276 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,277 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:13
+2025-04-24 17:26:32,278 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,279 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb6f
+2025-04-24 17:26:32,281 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,281 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:33899
+2025-04-24 17:26:32,282 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,283 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb70
+2025-04-24 17:26:32,285 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,285 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:3052
+2025-04-24 17:26:32,286 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,288 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb71
+2025-04-24 17:26:32,289 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,290 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:43075 to 172.16.95.129:3260
+2025-04-24 17:26:32,291 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,292 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb72
+2025-04-24 17:26:32,294 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,295 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:54464 to 172.16.95.129:21
+2025-04-24 17:26:32,297 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,298 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb73
+2025-04-24 17:26:32,300 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,300 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:35496 to 172.16.95.129:22
+2025-04-24 17:26:32,301 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,303 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb74
+2025-04-24 17:26:32,305 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,305 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:34992 to 172.16.95.129:23
+2025-04-24 17:26:32,306 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,308 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb75
+2025-04-24 17:26:32,309 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,310 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:48960 to 172.16.95.129:25
+2025-04-24 17:26:32,311 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,314 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb76
+2025-04-24 17:26:32,317 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,317 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:59124 to 172.16.95.129:53
+2025-04-24 17:26:32,318 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,320 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb77
+2025-04-24 17:26:32,321 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,322 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:35916 to 172.16.95.129:80
+2025-04-24 17:26:32,322 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,324 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb78
+2025-04-24 17:26:32,325 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,326 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:58818 to 172.16.95.129:139
+2025-04-24 17:26:32,326 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,328 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb79
+2025-04-24 17:26:32,329 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,330 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:54274 to 172.16.95.129:445
+2025-04-24 17:26:32,331 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,333 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7a
+2025-04-24 17:26:32,335 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,336 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:59088 to 172.16.95.129:3306
+2025-04-24 17:26:32,337 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,339 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7b
+2025-04-24 17:26:32,343 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,345 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:42782 to 172.16.95.129:5432
+2025-04-24 17:26:32,346 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,348 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7c
+2025-04-24 17:26:32,350 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,351 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:34482 to 172.16.95.129:8009
+2025-04-24 17:26:32,354 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,356 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7d
+2025-04-24 17:26:32,359 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,360 - WARNING - ALERT: Rule 135:1:1 from 172.16.95.1:39812 to 172.16.95.129:8180
+2025-04-24 17:26:32,361 - INFO - Alert uploaded to MongoDB: 172.16.95.1 -> 172.16.95.129
+2025-04-24 17:26:32,363 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7e
+2025-04-24 17:26:32,365 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,366 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:26:32,367 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:26:32,370 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb7f
+2025-04-24 17:26:32,371 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,372 - WARNING - ALERT: Rule 122:3:1 from 108.159.102.44:443 to 192.168.128.233:35546
+2025-04-24 17:26:32,373 - INFO - Alert uploaded to MongoDB: 108.159.102.44 -> 192.168.128.233
+2025-04-24 17:26:32,375 - INFO - Alert saved with ID: 680aac88eecc21a18f3bcb80
+2025-04-24 17:26:32,378 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,379 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:26:32,379 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:26:32,381 - INFO - Processed 33 new alerts, skipped 27258 duplicates
+2025-04-24 17:26:32,383 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:32,485 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:26:32,487 - INFO - Processing batch of 1 entries
+2025-04-24 17:26:32,487 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:26:32,996 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:33,007 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:17:07
+2025-04-24 17:26:33,030 - INFO - Processed 0 new alerts, skipped 27291 duplicates
+2025-04-24 17:26:33,032 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:33,543 - INFO - Processing batch of 5 entries
+2025-04-24 17:26:33,544 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:26:34,049 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:34,059 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:17:07
+2025-04-24 17:26:34,082 - INFO - Processed 0 new alerts, skipped 27291 duplicates
+2025-04-24 17:26:34,084 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:26:34,590 - INFO - Processing batch of 5 entries
+2025-04-24 17:26:34,591 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:26:35,204 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:35,215 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:17:07
+2025-04-24 17:26:35,242 - INFO - Processed 0 new alerts, skipped 27291 duplicates
+2025-04-24 17:26:35,244 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:26:35,651 - INFO - Processing batch of 4 entries
+2025-04-24 17:26:35,656 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:26:36,269 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:36,278 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:17:07
+2025-04-24 17:26:36,297 - INFO - Alert saved with ID: 680aac8ceecc21a18f3bcb8d
+2025-04-24 17:26:36,299 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:36,299 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:26:36,300 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:26:36,302 - INFO - Processed 1 new alerts, skipped 27291 duplicates
+2025-04-24 17:26:36,304 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:26:36,711 - INFO - Processing batch of 4 entries
+2025-04-24 17:26:36,714 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:26:37,209 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:37,218 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:37,238 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:37,239 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:26:37,748 - INFO - Processing batch of 5 entries
+2025-04-24 17:26:37,750 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:26:38,336 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:38,346 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:38,367 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:38,369 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:26:38,775 - INFO - Processing batch of 4 entries
+2025-04-24 17:26:38,775 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:26:39,304 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:39,314 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:39,333 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:39,335 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:26:39,841 - INFO - Processing batch of 5 entries
+2025-04-24 17:26:39,842 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:26:41,213 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:41,223 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:41,246 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:41,249 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:26:41,355 - INFO - Processing batch of 1 entries
+2025-04-24 17:26:41,356 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:26:41,942 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:41,947 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:41,970 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:41,971 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:26:42,378 - INFO - Processing batch of 4 entries
+2025-04-24 17:26:42,380 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:26:42,997 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:43,003 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:43,024 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:43,025 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:26:43,126 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:26:43,431 - INFO - Processing batch of 4 entries
+2025-04-24 17:26:43,433 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:26:43,964 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:26:43,969 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:26:43,993 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:26:43,994 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:26:44,488 - INFO - Monitoring task cancelled
+2025-04-24 17:29:10,690 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:29:10,699 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:29:10,703 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:29:10,709 - INFO - Started tcpdump process successfully
+2025-04-24 17:29:11,982 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:11,984 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:12,908 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:12,917 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:13,490 - INFO - Alert saved with ID: 680aad2981ba283c213deba7
+2025-04-24 17:29:13,492 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:13,493 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:29:13,494 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:29:13,497 - INFO - Processed 1 new alerts, skipped 27291 duplicates
+2025-04-24 17:29:13,500 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:13,602 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:13,603 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:14,236 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:14,243 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:14,264 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:14,266 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:14,671 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:14,674 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:15,214 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:15,221 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:15,248 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:15,250 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:15,759 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:15,761 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:16,504 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:16,513 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:16,543 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:16,545 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:16,849 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:16,850 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:17,467 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:17,474 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:17,498 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:17,499 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:17,909 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:17,910 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:18,653 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:18,658 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:18,689 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:18,691 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:18,997 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:18,998 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:19,599 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:19,604 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:19,629 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:19,630 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:20,035 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:20,037 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:20,645 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:20,653 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:20,693 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:20,695 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:20,798 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:29:21,104 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:21,107 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:21,838 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:21,843 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:21,867 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:21,869 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:22,173 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:22,174 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:22,844 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:22,850 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:22,877 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:22,879 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:23,182 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:23,183 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:23,685 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:23,692 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:23,715 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:23,716 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:24,222 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:24,222 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:24,720 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:24,727 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:24,759 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:24,762 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:25,268 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:25,270 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:25,822 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:25,827 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:25,848 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:25,849 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:26,354 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:26,355 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:26,961 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:26,967 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:26,986 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:26,988 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:27,394 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:27,395 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:27,962 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:27,967 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:27,987 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:27,989 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:28,394 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:28,395 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:28,935 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:28,940 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:28,963 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:28,965 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:29,471 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:29,472 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:29,981 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:29,989 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:30,020 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:30,022 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:30,531 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:30,532 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:31,049 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:31,055 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:31,074 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:31,076 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:31,178 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:29:31,582 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:31,582 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:32,099 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:32,105 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:32,127 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:32,129 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:32,633 - INFO - Processing batch of 5 entries
+2025-04-24 17:29:32,635 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:29:33,382 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:33,387 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:33,407 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:33,409 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:29:33,714 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:33,717 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:34,331 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:34,336 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:34,355 - INFO - Processed 0 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:34,357 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:34,763 - INFO - Processing batch of 4 entries
+2025-04-24 17:29:34,765 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:29:35,474 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:35,479 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:26:35
+2025-04-24 17:29:35,499 - INFO - Alert saved with ID: 680aad3f81ba283c213debf9
+2025-04-24 17:29:35,500 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:35,501 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:29:35,502 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:29:35,504 - INFO - Processed 1 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:35,505 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:29:35,810 - INFO - Processing batch of 3 entries
+2025-04-24 17:29:35,811 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:29:36,360 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:36,365 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:36,388 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:36,389 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:29:36,690 - INFO - Monitoring task cancelled
+2025-04-24 17:29:44,663 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:29:44,671 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:29:44,676 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:29:44,681 - INFO - Started tcpdump process successfully
+2025-04-24 17:29:48,311 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:48,312 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:49,015 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:49,024 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:49,523 - INFO - Alert saved with ID: 680aad4ddfe07a7a463b47f6
+2025-04-24 17:29:49,524 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:49,525 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:29:49,526 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:29:49,527 - INFO - Processed 1 new alerts, skipped 27292 duplicates
+2025-04-24 17:29:49,529 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:49,631 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:49,631 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:50,138 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:50,145 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:50,166 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:50,168 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:50,774 - INFO - Processing batch of 2 entries
+2025-04-24 17:29:50,776 - INFO - Analyzing batch of 2 traffic entries with ADS
+2025-04-24 17:29:51,409 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:51,417 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:51,441 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:51,443 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 17:29:53,562 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:53,564 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:54,118 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:54,125 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:54,145 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:54,147 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:54,651 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:54,652 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:55,152 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:55,157 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:55,176 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:55,178 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:55,280 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:29:55,684 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:55,686 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:56,186 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:56,192 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:56,212 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:56,214 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:58,623 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:58,625 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:29:59,153 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:29:59,158 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:29:59,180 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:29:59,182 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:29:59,687 - INFO - Processing batch of 1 entries
+2025-04-24 17:29:59,690 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:30:00,205 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:00,211 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:00,234 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:00,236 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:30:00,743 - INFO - Processing batch of 1 entries
+2025-04-24 17:30:00,745 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:30:01,245 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:01,251 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:01,273 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:01,274 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:30:01,782 - INFO - Processing batch of 5 entries
+2025-04-24 17:30:01,783 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:30:02,377 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:02,382 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:02,404 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:02,406 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:30:02,811 - INFO - Processing batch of 4 entries
+2025-04-24 17:30:02,812 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:30:03,314 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:03,319 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:03,341 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:03,342 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:30:03,952 - INFO - Processing batch of 4 entries
+2025-04-24 17:30:03,954 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:30:04,460 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:04,465 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:04,489 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:04,492 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:30:05,400 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 17:30:07,014 - INFO - Processing batch of 1 entries
+2025-04-24 17:30:07,016 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:30:07,656 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:07,665 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:07,691 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:07,692 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:30:08,097 - INFO - Processing batch of 4 entries
+2025-04-24 17:30:08,098 - INFO - Analyzing batch of 4 traffic entries with ADS
+2025-04-24 17:30:08,612 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:08,618 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:08,639 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:08,641 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 17:30:09,147 - INFO - Processing batch of 5 entries
+2025-04-24 17:30:09,148 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:30:09,680 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:09,685 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:09,706 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:09,707 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:30:10,212 - INFO - Processing batch of 5 entries
+2025-04-24 17:30:10,213 - INFO - Analyzing batch of 5 traffic entries with ADS
+2025-04-24 17:30:10,715 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:30:10,724 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:30:10,745 - INFO - Processed 0 new alerts, skipped 27293 duplicates
+2025-04-24 17:30:10,747 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 17:30:10,763 - INFO - Monitoring task cancelled
+2025-04-24 17:41:24,733 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:41:24,746 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 17:41:24,752 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 17:41:24,757 - INFO - Started tcpdump process successfully
+2025-04-24 17:41:25,909 - INFO - Processing batch of 3 entries
+2025-04-24 17:41:25,910 - INFO - Analyzing batch of 3 traffic entries with ADS
+2025-04-24 17:41:28,657 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:41:28,669 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:29:22
+2025-04-24 17:41:29,198 - INFO - Alert saved with ID: 680ab00963a4c91e599cd698
+2025-04-24 17:41:29,200 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:41:29,201 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:41:29,201 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:41:29,203 - INFO - Alert saved with ID: 680ab00963a4c91e599cd699
+2025-04-24 17:41:29,205 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:41:29,205 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:41:29,207 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:41:29,208 - INFO - Alert saved with ID: 680ab00963a4c91e599cd69a
+2025-04-24 17:41:29,211 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:41:29,211 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 17:41:29,212 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 17:41:29,214 - INFO - Processed 3 new alerts, skipped 27292 duplicates
+2025-04-24 17:41:29,216 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 17:41:31,375 - INFO - Processing batch of 1 entries
+2025-04-24 17:41:31,377 - INFO - Analyzing batch of 1 traffic entries with ADS
+2025-04-24 17:41:31,984 - ERROR - Error analyzing traffic with ADS: string indices must be integers, not 'str'
+2025-04-24 17:41:31,996 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:30:08
+2025-04-24 17:41:32,018 - INFO - Processed 0 new alerts, skipped 27295 duplicates
+2025-04-24 17:41:32,020 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 17:41:33,952 - INFO - Monitoring task cancelled
+2025-04-24 18:10:42,844 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 18:10:42,854 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 18:10:42,858 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 18:10:42,864 - INFO - Started tcpdump process successfully
+2025-04-24 18:10:43,956 - INFO - Processing batch of 3 entries
+2025-04-24 18:10:44,478 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:30:08
+2025-04-24 18:10:44,966 - INFO - Alert saved with ID: 680ab6e4868a2de69975f73c
+2025-04-24 18:10:44,967 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:44,968 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:10:44,969 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:10:44,970 - INFO - Alert saved with ID: 680ab6e4868a2de69975f73d
+2025-04-24 18:10:44,971 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:44,972 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:10:44,973 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:10:44,975 - INFO - Processed 2 new alerts, skipped 27294 duplicates
+2025-04-24 18:10:44,977 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:10:45,375 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:45,384 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:45,406 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:45,407 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:46,947 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:46,956 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:46,979 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:46,981 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:47,991 - INFO - Processing batch of 2 entries
+2025-04-24 18:10:48,001 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:48,023 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:48,024 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:10:49,355 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:49,370 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:49,437 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:49,440 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:51,353 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:51,366 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:51,432 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:51,435 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:52,807 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:52,814 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:52,838 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:52,840 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:52,941 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:10:53,854 - INFO - Processing batch of 4 entries
+2025-04-24 18:10:53,865 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:53,891 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:53,893 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:10:54,895 - INFO - Processing batch of 3 entries
+2025-04-24 18:10:54,907 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:54,931 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:54,933 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:10:56,046 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:56,053 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:56,076 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:56,077 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:57,199 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:57,209 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:57,232 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:57,233 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:10:58,242 - INFO - Processing batch of 2 entries
+2025-04-24 18:10:58,250 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:58,272 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:58,274 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:10:59,384 - INFO - Processing batch of 1 entries
+2025-04-24 18:10:59,394 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:10:59,423 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:10:59,425 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:00,436 - INFO - Processing batch of 4 entries
+2025-04-24 18:11:00,449 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:00,470 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:00,472 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:11:01,597 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:01,617 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:01,660 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:01,662 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:02,773 - INFO - Processing batch of 7 entries
+2025-04-24 18:11:02,790 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:02,816 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:02,818 - INFO - Saved 7 traffic records to MongoDB
+2025-04-24 18:11:03,120 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:03,786 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:03,792 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:03,812 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:03,814 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:05,327 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:05,337 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:05,363 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:05,368 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:06,378 - INFO - Processing batch of 2 entries
+2025-04-24 18:11:06,384 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:06,423 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:06,425 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:11:07,571 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:07,578 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:07,614 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:07,615 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:08,699 - INFO - Processing batch of 4 entries
+2025-04-24 18:11:08,714 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:08,736 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:08,738 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:11:09,859 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:09,869 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:09,916 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:09,919 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:11,428 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:11,448 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:11,503 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:11,505 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:13,216 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:13,431 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:13,446 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:13,494 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:13,496 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:15,412 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:15,431 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:15,466 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:15,469 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:16,487 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:16,509 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:16,530 - INFO - Processed 0 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:16,532 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:17,545 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:17,570 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 17:41:25
+2025-04-24 18:11:17,591 - INFO - Alert saved with ID: 680ab705868a2de69975f777
+2025-04-24 18:11:17,592 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:17,593 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:11:17,593 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:11:17,595 - INFO - Processed 1 new alerts, skipped 27296 duplicates
+2025-04-24 18:11:17,597 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:18,608 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:18,633 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:18,660 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:18,662 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:19,714 - INFO - Processing batch of 6 entries
+2025-04-24 18:11:19,726 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:19,750 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:19,753 - INFO - Saved 6 traffic records to MongoDB
+2025-04-24 18:11:20,767 - INFO - Processing batch of 6 entries
+2025-04-24 18:11:20,797 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:20,839 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:20,845 - INFO - Saved 6 traffic records to MongoDB
+2025-04-24 18:11:21,855 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:21,879 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:21,903 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:21,907 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:22,918 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:22,943 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:22,966 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:22,968 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:23,271 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:23,982 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:24,004 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:24,026 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:24,027 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:25,044 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:25,066 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:25,088 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:25,090 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:26,098 - INFO - Processing batch of 8 entries
+2025-04-24 18:11:26,113 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:26,134 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:26,136 - INFO - Saved 8 traffic records to MongoDB
+2025-04-24 18:11:27,146 - INFO - Processing batch of 4 entries
+2025-04-24 18:11:27,159 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:27,181 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:27,182 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:11:28,195 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:28,218 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:28,239 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:28,241 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:29,253 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:29,285 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:29,309 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:29,311 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:30,321 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:30,343 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:30,362 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:30,364 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:31,376 - INFO - Processing batch of 8 entries
+2025-04-24 18:11:31,397 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:31,422 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:31,424 - INFO - Saved 8 traffic records to MongoDB
+2025-04-24 18:11:32,499 - INFO - Processing batch of 2 entries
+2025-04-24 18:11:32,508 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:32,531 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:32,533 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:11:33,345 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:33,548 - INFO - Processing batch of 6 entries
+2025-04-24 18:11:33,562 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:33,588 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:33,590 - INFO - Saved 6 traffic records to MongoDB
+2025-04-24 18:11:35,503 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:35,521 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:35,566 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:35,568 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:37,487 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:37,500 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:37,559 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:37,561 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:38,551 - INFO - Processing batch of 3 entries
+2025-04-24 18:11:38,563 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:38,591 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:38,592 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:11:39,600 - INFO - Processing batch of 2 entries
+2025-04-24 18:11:39,611 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:39,636 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:39,638 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:11:41,379 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:41,394 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:41,419 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:41,421 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:43,363 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:43,379 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:43,415 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:43,417 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:43,518 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:45,351 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:45,365 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:45,441 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:45,449 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:47,443 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:47,459 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:47,490 - INFO - Processed 0 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:47,492 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:49,405 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:49,423 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:05
+2025-04-24 18:11:49,461 - INFO - Alert saved with ID: 680ab725868a2de69975f805
+2025-04-24 18:11:49,463 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:49,463 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:11:49,464 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:11:49,466 - INFO - Processed 1 new alerts, skipped 27297 duplicates
+2025-04-24 18:11:49,469 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:50,442 - INFO - Processing batch of 9 entries
+2025-04-24 18:11:50,472 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:50,498 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:50,500 - INFO - Saved 9 traffic records to MongoDB
+2025-04-24 18:11:51,515 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:51,540 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:51,562 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:51,563 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:52,575 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:52,600 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:52,625 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:52,627 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:11:53,598 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:11:53,601 - INFO - Processing batch of 3 entries
+2025-04-24 18:11:53,610 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:53,634 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:53,636 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:11:54,646 - INFO - Processing batch of 7 entries
+2025-04-24 18:11:54,666 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:54,689 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:54,690 - INFO - Saved 7 traffic records to MongoDB
+2025-04-24 18:11:55,799 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:55,807 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:55,841 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:55,843 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:57,557 - INFO - Processing batch of 1 entries
+2025-04-24 18:11:57,567 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:57,611 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:57,613 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:11:58,624 - INFO - Processing batch of 7 entries
+2025-04-24 18:11:58,644 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:58,670 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:58,672 - INFO - Saved 7 traffic records to MongoDB
+2025-04-24 18:11:59,687 - INFO - Processing batch of 10 entries
+2025-04-24 18:11:59,715 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:11:59,746 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:11:59,751 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:00,762 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:00,787 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:12:00,811 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:12:00,813 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:01,923 - INFO - Processing batch of 9 entries
+2025-04-24 18:12:01,943 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:12:01,964 - INFO - Processed 0 new alerts, skipped 27298 duplicates
+2025-04-24 18:12:01,967 - INFO - Saved 9 traffic records to MongoDB
+2025-04-24 18:12:02,965 - INFO - Monitoring task cancelled
+2025-04-24 18:12:03,004 - INFO - Monitoring stopped
+2025-04-24 18:12:41,364 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 18:12:41,373 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-24 18:12:41,377 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-24 18:12:41,385 - INFO - Started tcpdump process successfully
+2025-04-24 18:12:42,535 - INFO - Processing batch of 3 entries
+2025-04-24 18:12:42,552 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:11:32
+2025-04-24 18:12:43,065 - INFO - Alert saved with ID: 680ab75b00d16a30772a7856
+2025-04-24 18:12:43,067 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:12:43,067 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:12:43,068 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:12:43,069 - INFO - Alert saved with ID: 680ab75b00d16a30772a7857
+2025-04-24 18:12:43,071 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:12:43,072 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:12:43,073 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:12:43,075 - INFO - Processed 2 new alerts, skipped 27297 duplicates
+2025-04-24 18:12:43,077 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:12:43,582 - INFO - Processing batch of 5 entries
+2025-04-24 18:12:43,607 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:43,634 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:43,636 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 18:12:44,651 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:44,673 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:44,694 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:44,696 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:45,710 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:45,735 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:45,761 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:45,763 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:46,778 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:46,799 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:46,820 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:46,822 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:47,836 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:47,856 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:47,877 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:47,879 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:48,894 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:48,917 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:48,938 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:48,940 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:49,950 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:49,969 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:49,990 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:49,992 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:51,006 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:51,023 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:51,044 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:51,046 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:51,454 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:12:52,018 - INFO - Processing batch of 9 entries
+2025-04-24 18:12:52,035 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:52,062 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:52,063 - INFO - Saved 9 traffic records to MongoDB
+2025-04-24 18:12:53,077 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:53,107 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:53,134 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:53,136 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:54,152 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:54,177 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:54,199 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:54,201 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:55,215 - INFO - Processing batch of 10 entries
+2025-04-24 18:12:55,241 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:55,270 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:55,272 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:12:56,385 - INFO - Processing batch of 5 entries
+2025-04-24 18:12:56,399 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:56,426 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:56,428 - INFO - Saved 5 traffic records to MongoDB
+2025-04-24 18:12:57,440 - INFO - Processing batch of 2 entries
+2025-04-24 18:12:57,453 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:57,493 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:57,496 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:12:58,511 - INFO - Processing batch of 8 entries
+2025-04-24 18:12:58,547 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:58,608 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:58,613 - INFO - Saved 8 traffic records to MongoDB
+2025-04-24 18:12:59,522 - INFO - Processing batch of 9 entries
+2025-04-24 18:12:59,544 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:12:59,566 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:12:59,568 - INFO - Saved 9 traffic records to MongoDB
+2025-04-24 18:13:00,580 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:00,603 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:00,627 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:00,628 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:01,540 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:01,644 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:01,665 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:01,688 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:01,690 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:02,701 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:02,725 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:02,749 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:02,751 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:03,763 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:03,791 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:03,814 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:03,815 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:04,828 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:04,853 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:04,877 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:04,879 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:05,890 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:05,917 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:05,948 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:05,950 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:06,963 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:06,994 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:07,029 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:07,031 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:08,041 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:08,061 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:08,091 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:08,094 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:09,403 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:09,411 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:09,437 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:09,439 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:10,540 - INFO - Processing batch of 6 entries
+2025-04-24 18:13:10,558 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:10,585 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:10,587 - INFO - Saved 6 traffic records to MongoDB
+2025-04-24 18:13:11,592 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:11,597 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:11,620 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:11,622 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:11,723 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:12,630 - INFO - Processing batch of 4 entries
+2025-04-24 18:13:12,646 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:12,668 - INFO - Processed 0 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:12,670 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:13:13,684 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:13,718 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:12:03
+2025-04-24 18:13:13,751 - INFO - Alert saved with ID: 680ab77900d16a30772a7941
+2025-04-24 18:13:13,753 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:13,755 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:13:13,755 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:13:13,759 - INFO - Processed 1 new alerts, skipped 27299 duplicates
+2025-04-24 18:13:13,762 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:14,778 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:14,803 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:14,825 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:14,827 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:15,840 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:15,861 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:15,888 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:15,890 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:16,898 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:16,906 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:16,928 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:16,930 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:18,003 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:18,012 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:18,036 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:18,038 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:19,052 - INFO - Processing batch of 6 entries
+2025-04-24 18:13:19,067 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:19,090 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:19,092 - INFO - Saved 6 traffic records to MongoDB
+2025-04-24 18:13:20,203 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:20,217 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:20,283 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:20,286 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:21,455 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:21,470 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:21,506 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:21,508 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:21,811 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:22,618 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:22,627 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:22,651 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:22,652 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:23,626 - INFO - Processing batch of 7 entries
+2025-04-24 18:13:23,646 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:23,669 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:23,672 - INFO - Saved 7 traffic records to MongoDB
+2025-04-24 18:13:24,688 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:24,718 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:24,741 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:24,744 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:25,758 - INFO - Processing batch of 10 entries
+2025-04-24 18:13:25,781 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:25,809 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:25,811 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:13:26,825 - INFO - Processing batch of 8 entries
+2025-04-24 18:13:26,842 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:26,865 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:26,867 - INFO - Saved 8 traffic records to MongoDB
+2025-04-24 18:13:28,004 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:28,010 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:28,033 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:28,034 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:29,045 - INFO - Processing batch of 4 entries
+2025-04-24 18:13:29,057 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:29,083 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:29,085 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:13:30,193 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:30,203 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:30,226 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:30,228 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:31,387 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:31,400 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:31,464 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:31,467 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:31,971 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:33,380 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:33,393 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:33,457 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:33,461 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:34,472 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:34,481 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:34,503 - INFO - Processed 0 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:34,505 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:35,530 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:35,539 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:02
+2025-04-24 18:13:35,564 - INFO - Alert saved with ID: 680ab78f00d16a30772a799b
+2025-04-24 18:13:35,566 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:35,568 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:13:35,571 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:13:35,576 - INFO - Processed 1 new alerts, skipped 27300 duplicates
+2025-04-24 18:13:35,578 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:37,339 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:37,353 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:37,412 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:37,414 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:39,427 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:39,448 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:39,510 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:39,512 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:40,551 - INFO - Processing batch of 4 entries
+2025-04-24 18:13:40,567 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:40,594 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:40,596 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:13:41,706 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:41,717 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:41,775 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:41,778 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:42,083 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:43,387 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:43,396 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:43,421 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:43,423 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:44,733 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:44,747 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:44,777 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:44,780 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:45,790 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:45,816 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:45,891 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:45,895 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:46,911 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:46,922 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:46,944 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:46,945 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:48,063 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:48,084 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:48,122 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:48,124 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:49,438 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:49,452 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:49,511 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:49,513 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:50,622 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:50,644 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:50,672 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:50,673 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:51,641 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:51,654 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:51,679 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:51,680 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:52,183 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:13:52,803 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:52,813 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:52,850 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:52,851 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:53,961 - INFO - Processing batch of 3 entries
+2025-04-24 18:13:53,970 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:53,992 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:53,993 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:13:55,102 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:55,113 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:55,137 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:55,138 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:56,152 - INFO - Processing batch of 4 entries
+2025-04-24 18:13:56,171 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:56,196 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:56,198 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:13:57,318 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:57,325 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:57,362 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:57,363 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:13:58,445 - INFO - Processing batch of 2 entries
+2025-04-24 18:13:58,452 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:58,472 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:58,473 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:13:59,613 - INFO - Processing batch of 1 entries
+2025-04-24 18:13:59,634 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:13:59,695 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:13:59,698 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:00,712 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:00,739 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:00,763 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:00,765 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:01,780 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:01,803 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:01,826 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:01,828 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:02,233 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:02,839 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:02,859 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:02,882 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:02,884 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:03,895 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:03,913 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:03,935 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:03,937 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:04,951 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:04,971 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:04,992 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:04,994 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:06,009 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:06,031 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:06,051 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:06,053 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:07,063 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:07,083 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:07,103 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:07,105 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:08,118 - INFO - Processing batch of 10 entries
+2025-04-24 18:14:08,135 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:08,156 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:08,158 - INFO - Saved 10 traffic records to MongoDB
+2025-04-24 18:14:09,170 - INFO - Processing batch of 8 entries
+2025-04-24 18:14:09,180 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:09,203 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:09,204 - INFO - Saved 8 traffic records to MongoDB
+2025-04-24 18:14:10,215 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:10,226 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:10,246 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:10,247 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:11,321 - INFO - Processing batch of 4 entries
+2025-04-24 18:14:11,334 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:11,354 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:11,355 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:14:12,268 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:12,472 - INFO - Processing batch of 3 entries
+2025-04-24 18:14:12,488 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:12,514 - INFO - Processed 0 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:12,516 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:14:13,627 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:13,641 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:13:33
+2025-04-24 18:14:13,665 - INFO - Alert saved with ID: 680ab7b500d16a30772a7a1d
+2025-04-24 18:14:13,666 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:13,667 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-24 18:14:13,669 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-24 18:14:13,672 - INFO - Processed 1 new alerts, skipped 27301 duplicates
+2025-04-24 18:14:13,674 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:15,411 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:15,429 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:15,461 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:15,463 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:17,387 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:17,395 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:17,419 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:17,421 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:19,371 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:19,386 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:19,452 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:19,455 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:21,459 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:21,482 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:21,514 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:21,516 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:22,423 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:23,431 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:23,445 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:23,492 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:23,495 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:24,503 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:24,524 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:24,548 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:24,549 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:25,525 - INFO - Processing batch of 3 entries
+2025-04-24 18:14:25,538 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:25,560 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:25,562 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:14:26,572 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:26,582 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:26,610 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:26,612 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:27,725 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:27,733 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:27,753 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:27,755 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:28,778 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:28,791 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:28,849 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:28,851 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:29,829 - INFO - Processing batch of 3 entries
+2025-04-24 18:14:29,841 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:29,867 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:29,868 - INFO - Saved 3 traffic records to MongoDB
+2025-04-24 18:14:31,377 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:31,385 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:31,418 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:31,421 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:32,430 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:32,441 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:32,467 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:32,469 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:32,571 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:33,495 - INFO - Processing batch of 2 entries
+2025-04-24 18:14:33,507 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:33,566 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:33,569 - INFO - Saved 2 traffic records to MongoDB
+2025-04-24 18:14:34,679 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:34,688 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:34,716 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:34,718 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:35,827 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:35,852 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:35,879 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:35,881 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:37,396 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:37,418 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:37,481 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:37,484 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:39,451 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:39,466 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:39,524 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:39,526 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:40,500 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:40,508 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:40,532 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:40,534 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:41,637 - INFO - Processing batch of 4 entries
+2025-04-24 18:14:41,652 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:41,677 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:41,679 - INFO - Saved 4 traffic records to MongoDB
+2025-04-24 18:14:42,586 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:43,419 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:43,432 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:43,495 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:43,498 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:45,409 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:45,417 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:45,445 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:45,447 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:47,360 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:47,370 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:47,408 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:47,414 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:49,391 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:49,400 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:49,446 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:49,448 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:51,383 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:51,401 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:51,448 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:51,451 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:52,764 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-24 18:14:53,383 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:53,392 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:53,416 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:53,418 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:55,387 - INFO - Processing batch of 1 entries
+2025-04-24 18:14:55,393 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-24 18:14:55,416 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-24 18:14:55,418 - INFO - Saved 1 traffic records to MongoDB
+2025-04-24 18:14:56,410 - INFO - Processing batch of 7 entries
+2025-04-24 18:14:56,426 - INFO - Monitoring task cancelled
+2025-04-25 10:48:16,624 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-25 10:48:16,655 - INFO - Successfully connected to MongoDB: anomaly-detection
+2025-04-25 10:48:16,659 - INFO - Starting to monitor Snort alerts and traffic at /var/log/snort/alert
+2025-04-25 10:48:16,683 - INFO - Started tcpdump process successfully
+2025-04-25 10:48:17,765 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:18,064 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:18,771 - INFO - Alert saved with ID: 680ba0b2fbf32cc3fb8ae1b1
+2025-04-25 10:48:19,169 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:19,170 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-25 10:48:19,171 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-25 10:48:19,173 - INFO - Processed 1 new alerts, skipped 27301 duplicates
+2025-04-25 10:48:19,175 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:19,276 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:19,285 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:19,305 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:19,307 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:20,339 - INFO - Processing batch of 6 entries
+2025-04-25 10:48:20,356 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:20,376 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:20,378 - INFO - Saved 6 traffic records to MongoDB
+2025-04-25 10:48:21,489 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:21,498 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:21,519 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:21,520 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:22,901 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:22,912 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:22,934 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:22,935 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:23,950 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:23,971 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:24,015 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:24,017 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:25,026 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:25,048 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:25,069 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:25,071 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:26,086 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:26,107 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:26,128 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:26,129 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:26,737 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:48:27,178 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:27,202 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:27,222 - INFO - Processed 0 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:27,224 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:28,197 - INFO - Processing batch of 9 entries
+2025-04-25 10:48:28,218 - INFO - Using latest alert timestamp from MongoDB: 2025-04-24 18:14:04
+2025-04-25 10:48:28,238 - INFO - Alert saved with ID: 680ba0bcfbf32cc3fb8ae1e4
+2025-04-25 10:48:28,239 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:28,240 - WARNING - ALERT: Rule 116:414:1 from 0.0.0.0:68 to 255.255.255.255:67
+2025-04-25 10:48:28,241 - INFO - Alert uploaded to MongoDB: 0.0.0.0 -> 255.255.255.255
+2025-04-25 10:48:28,242 - INFO - Alert saved with ID: 680ba0bcfbf32cc3fb8ae1e5
+2025-04-25 10:48:28,243 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:28,244 - WARNING - ALERT: Rule 116:408:1 from 0.0.0.0:68 to 255.255.255.255:67
+2025-04-25 10:48:28,245 - INFO - Alert uploaded to MongoDB: 0.0.0.0 -> 255.255.255.255
+2025-04-25 10:48:28,247 - INFO - Alert saved with ID: 680ba0bcfbf32cc3fb8ae1e6
+2025-04-25 10:48:28,248 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:28,249 - WARNING - ALERT: Rule 116:414:1 from 192.168.1.1:67 to 255.255.255.255:68
+2025-04-25 10:48:28,250 - INFO - Alert uploaded to MongoDB: 192.168.1.1 -> 255.255.255.255
+2025-04-25 10:48:28,251 - INFO - Processed 3 new alerts, skipped 27302 duplicates
+2025-04-25 10:48:28,254 - INFO - Saved 9 traffic records to MongoDB
+2025-04-25 10:48:29,267 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:29,288 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:29,309 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:29,312 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:30,327 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:30,352 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:30,372 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:30,374 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:48:31,486 - INFO - Processing batch of 5 entries
+2025-04-25 10:48:31,505 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:31,525 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:31,527 - INFO - Saved 5 traffic records to MongoDB
+2025-04-25 10:48:32,638 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:32,649 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:32,671 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:32,672 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:33,745 - INFO - Processing batch of 4 entries
+2025-04-25 10:48:33,760 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:33,780 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:33,782 - INFO - Saved 4 traffic records to MongoDB
+2025-04-25 10:48:36,508 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:36,519 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:36,540 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:36,541 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:36,844 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:48:37,552 - INFO - Processing batch of 2 entries
+2025-04-25 10:48:37,565 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:37,585 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:37,586 - INFO - Saved 2 traffic records to MongoDB
+2025-04-25 10:48:38,698 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:38,709 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:38,729 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:38,731 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:39,845 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:39,856 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:39,876 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:39,877 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:43,021 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:43,033 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:43,054 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:43,055 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:44,050 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:44,061 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:44,081 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:44,082 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:45,199 - INFO - Processing batch of 3 entries
+2025-04-25 10:48:45,214 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:45,233 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:45,234 - INFO - Saved 3 traffic records to MongoDB
+2025-04-25 10:48:46,945 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:48:48,641 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:48,652 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:48,673 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:48,674 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:49,693 - INFO - Processing batch of 2 entries
+2025-04-25 10:48:49,704 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:49,725 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:49,727 - INFO - Saved 2 traffic records to MongoDB
+2025-04-25 10:48:50,838 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:50,848 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:50,867 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:50,869 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:51,855 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:51,871 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:51,892 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:51,894 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:53,006 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:53,017 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:53,036 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:53,039 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:54,149 - INFO - Processing batch of 1 entries
+2025-04-25 10:48:54,159 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:54,182 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:54,184 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:55,193 - INFO - Processing batch of 2 entries
+2025-04-25 10:48:55,205 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:55,225 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:55,227 - INFO - Saved 2 traffic records to MongoDB
+2025-04-25 10:48:56,285 - INFO - Processing batch of 2 entries
+2025-04-25 10:48:56,299 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:56,320 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:56,321 - INFO - Saved 2 traffic records to MongoDB
+2025-04-25 10:48:57,000 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:48:57,306 - INFO - Processing batch of 9 entries
+2025-04-25 10:48:57,328 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:57,349 - INFO - Processed 0 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:57,351 - INFO - Saved 9 traffic records to MongoDB
+2025-04-25 10:48:58,355 - INFO - Processing batch of 7 entries
+2025-04-25 10:48:58,376 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:22
+2025-04-25 10:48:58,398 - INFO - Alert saved with ID: 680ba0dafbf32cc3fb8ae22c
+2025-04-25 10:48:58,400 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:48:58,401 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-25 10:48:58,401 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-25 10:48:58,403 - INFO - Processed 1 new alerts, skipped 27305 duplicates
+2025-04-25 10:48:58,405 - INFO - Saved 7 traffic records to MongoDB
+2025-04-25 10:48:59,421 - INFO - Processing batch of 10 entries
+2025-04-25 10:48:59,444 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:48:59,464 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:48:59,466 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:00,481 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:00,503 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:00,524 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:00,526 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:01,542 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:01,564 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:01,585 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:01,587 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:02,602 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:02,624 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:02,644 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:02,646 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:03,662 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:03,683 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:03,705 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:03,706 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:04,722 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:04,743 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:04,765 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:04,766 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:05,777 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:05,795 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:05,816 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:05,818 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:06,829 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:06,849 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:06,869 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:06,886 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:07,089 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:49:07,897 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:07,911 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:07,933 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:07,935 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:08,948 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:08,967 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:08,988 - INFO - Processed 0 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:08,990 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:10,005 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:10,024 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:48:28
+2025-04-25 10:49:10,045 - INFO - Alert saved with ID: 680ba0e6fbf32cc3fb8ae298
+2025-04-25 10:49:10,046 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:49:10,047 - WARNING - ALERT: Rule 116:414:1 from 0.0.0.0:68 to 255.255.255.255:67
+2025-04-25 10:49:10,047 - INFO - Alert uploaded to MongoDB: 0.0.0.0 -> 255.255.255.255
+2025-04-25 10:49:10,049 - INFO - Alert saved with ID: 680ba0e6fbf32cc3fb8ae299
+2025-04-25 10:49:10,050 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:49:10,051 - WARNING - ALERT: Rule 116:408:1 from 0.0.0.0:68 to 255.255.255.255:67
+2025-04-25 10:49:10,051 - INFO - Alert uploaded to MongoDB: 0.0.0.0 -> 255.255.255.255
+2025-04-25 10:49:10,053 - INFO - Alert saved with ID: 680ba0e6fbf32cc3fb8ae29a
+2025-04-25 10:49:10,054 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:49:10,054 - WARNING - ALERT: Rule 122:23:1 from 192.168.1.29:56110 to 239.255.255.250:3702
+2025-04-25 10:49:10,055 - INFO - Alert uploaded to MongoDB: 192.168.1.29 -> 239.255.255.250
+2025-04-25 10:49:10,057 - INFO - Processed 3 new alerts, skipped 27306 duplicates
+2025-04-25 10:49:10,058 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:11,073 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:11,089 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:08
+2025-04-25 10:49:11,110 - INFO - Processed 0 new alerts, skipped 27309 duplicates
+2025-04-25 10:49:11,112 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:12,123 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:12,138 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:08
+2025-04-25 10:49:12,158 - INFO - Processed 0 new alerts, skipped 27309 duplicates
+2025-04-25 10:49:12,160 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:13,172 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:13,187 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:08
+2025-04-25 10:49:13,208 - INFO - Alert saved with ID: 680ba0e9fbf32cc3fb8ae2b9
+2025-04-25 10:49:13,209 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:49:13,210 - WARNING - ALERT: Rule 122:23:1 from fe80:0 to ff02:0
+2025-04-25 10:49:13,211 - INFO - Alert uploaded to MongoDB: fe80 -> ff02
+2025-04-25 10:49:13,214 - INFO - Processed 1 new alerts, skipped 27309 duplicates
+2025-04-25 10:49:13,215 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:14,229 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:14,244 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:14,266 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:14,267 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:15,282 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:15,301 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:15,321 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:15,325 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:16,343 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:16,374 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:16,401 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:16,403 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:17,115 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:49:17,422 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:17,431 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:17,451 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:17,453 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:18,467 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:18,483 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:18,510 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:18,512 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:19,527 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:19,546 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:19,567 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:19,569 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:20,584 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:20,602 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:20,626 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:20,628 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:21,642 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:21,657 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:21,677 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:21,679 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:22,691 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:22,707 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:22,733 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:22,735 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:23,749 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:23,764 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:23,796 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:23,798 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:24,809 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:24,826 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:24,847 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:24,849 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:25,858 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:25,877 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:25,911 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:25,913 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:26,922 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:26,939 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:26,963 - INFO - Processed 0 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:26,966 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:27,168 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:49:27,976 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:27,998 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:09
+2025-04-25 10:49:28,020 - INFO - Alert saved with ID: 680ba0f8fbf32cc3fb8ae346
+2025-04-25 10:49:28,021 - INFO - Saved 1 traffic records to MongoDB
+2025-04-25 10:49:28,022 - WARNING - ALERT: Rule 112:1:1 from : to :
+2025-04-25 10:49:28,023 - INFO - Alert uploaded to MongoDB:  -> 
+2025-04-25 10:49:28,025 - INFO - Processed 1 new alerts, skipped 27310 duplicates
+2025-04-25 10:49:28,027 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:29,038 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:29,055 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:29,089 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:29,091 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:30,099 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:30,119 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:30,155 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:30,157 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:31,167 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:31,190 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:31,212 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:31,215 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:32,224 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:32,247 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:32,289 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:32,291 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:33,306 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:33,323 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:33,346 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:33,348 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:34,361 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:34,381 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:34,410 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:34,412 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:35,425 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:35,439 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:35,460 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:35,462 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:36,474 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:36,491 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:36,513 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:36,515 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:37,224 - WARNING - Alert file does not exist: /var/log/snort/alert
+2025-04-25 10:49:37,530 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:37,547 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:37,570 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:37,572 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:38,585 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:38,608 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:38,633 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:38,635 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:39,646 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:39,665 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:39,687 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:39,689 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:40,702 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:40,724 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:40,746 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:40,748 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:41,755 - INFO - Processing batch of 10 entries
+2025-04-25 10:49:41,779 - INFO - Using latest alert timestamp from MongoDB: 2025-04-25 10:49:21
+2025-04-25 10:49:41,801 - INFO - Processed 0 new alerts, skipped 27311 duplicates
+2025-04-25 10:49:41,802 - INFO - Saved 10 traffic records to MongoDB
+2025-04-25 10:49:42,343 - INFO - Monitoring task cancelled

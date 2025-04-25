@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // Hook up the settings form properly
+    // Completely rewritten form handling code
     const form = document.getElementById('settingsForm');
     if (form) {
         form.addEventListener('submit', async function(e) {
@@ -110,17 +110,53 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.disabled = true;
 
             try {
-                const response = await fetch(`${window.location.origin}/settings/config`, {  // <-- updated URL
+                // Convert FormData to JSON object for better control
+                const formObject = {};
+                formData.forEach((value, key) => {
+                    // Handle special cases like checkboxes
+                    if (key === 'pcap_capture' || key === 'ads_enabled') {
+                        formObject[key] = true; // Checkbox is present in form data only when checked
+                    } else {
+                        formObject[key] = value;
+                    }
+                });
+                
+                // Add explicit false values for unchecked checkboxes
+                if (!formObject.hasOwnProperty('pcap_capture')) {
+                    formObject.pcap_capture = false;
+                }
+                if (!formObject.hasOwnProperty('ads_enabled')) {
+                    formObject.ads_enabled = false;
+                }
+
+                // Handle arrays (comma-separated values)
+                if (formObject.rule_paths) {
+                    formObject.rule_paths = formObject.rule_paths.split(',').map(p => p.trim());
+                }
+                if (formObject.custom_rules) {
+                    formObject.custom_rules = formObject.custom_rules.split(',').map(r => r.trim());
+                }
+
+                // Log what we're sending for debugging
+                console.log('Sending form data:', formObject);
+
+                // Send as JSON instead of FormData
+                const response = await fetch(`${window.location.origin}/settings/config`, {
                     method: 'POST',
-                    credentials: 'include',           // include session cookie
+                    credentials: 'include',
                     headers: {
+                        'Content-Type': 'application/json',
                         'X-Requested-With': 'XMLHttpRequest'
                     },
-                    body: formData                    // let the browser set multipart‑form headers
+                    body: JSON.stringify(formObject)
                 });
+                
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                await response.json();
-                alert('Settings saved');
+                
+                const result = await response.json();
+                console.log('Server response:', result);
+                
+                alert('Settings saved successfully');
                 location.reload();
             } catch (error) {
                 console.error('Config save error:', error);

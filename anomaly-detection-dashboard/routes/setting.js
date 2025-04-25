@@ -28,13 +28,20 @@ function startSnortProcess(cfg) {
     // required arguments with validated mode (default to 'snort')
     const validModes = ['snort', 'ads', 'both'];
     const mode = (cfg.mode && validModes.includes(cfg.mode)) ? cfg.mode : 'snort';
+    
+    console.log(`Starting Snort in ${mode} mode`); // Debug log
+    
     args.push('--interface', cfg.snort_interface);
     args.push('--config',    cfg.snort_config);
     args.push('--mode',      mode);
 
-    // optional arguments (remove duplicate push for mode)
+    // Only add ads-mode if we're in ads or both mode
+    if ((mode === 'ads' || mode === 'both') && cfg.ads_mode) {
+        args.push('--ads-mode', cfg.ads_mode);
+    }
+
+    // optional arguments
     if (cfg.log_dir)         args.push('--log-dir', cfg.log_dir);
-    if (cfg.ads_mode)        args.push('--ads-mode', cfg.ads_mode);
     if (cfg.mongo_uri)       args.push('--mongo-uri', cfg.mongo_uri);
     if (cfg.db_name)         args.push('--db-name',   cfg.db_name);
     if (cfg.batch_size)      args.push('--batch-size', cfg.batch_size.toString());
@@ -48,9 +55,11 @@ function startSnortProcess(cfg) {
     if (cfg.pcap_capture)    args.push('--pcap-capture');
     if (cfg.pcap_dir)        args.push('--pcap-dir', cfg.pcap_dir);
 
-    // any raw args after “--”
+    // Fix snort_args handling - use --snort-args instead of bare --
     if (cfg.snort_args) {
-        args.push('--', ...cfg.snort_args.split(/\s+/));
+        // Instead of adding a standalone "--", use the proper --snort-args parameter
+        args.push('--snort-args', cfg.snort_args);
+        console.log(`Adding snort arguments: ${cfg.snort_args}`);
     }
 
     systemProcess = spawn('python3', [ script, ...args ], { env: process.env, stdio: 'inherit' });
@@ -143,39 +152,49 @@ router.put('/config', authMiddleware, async (req, res) => {
     }
 });
 
+// Update middleware to parse JSON
+router.use(express.json());
+
 // Update configuration - Add POST handler for form submissions
 router.post('/config', authMiddleware, async (req, res) => {
     try {
+        console.log("Form data received (JSON):", req.body);
         const cfg = await SystemConfig.getConfig();
-        Object.assign(cfg, {
-            mongo_uri: req.body.mongo_uri,
-            db_name: req.body.db_name,
-            mode: req.body.mode,
-            ads_mode: req.body.ads_mode,
-            snort_interface: req.body.snort_interface,
-            // Use default if snort_config is missing/undefined
-            snort_config: (req.body.snort_config && req.body.snort_config !== "undefined")
-                          ? req.body.snort_config : "/etc/snort/snort.lua",
-            rule_paths: req.body.rule_paths?.split(',').map(s => s.trim()) || [],
-            custom_rules: req.body.custom_rules?.split(',').map(s => s.trim()) || [],
-            daq_mode: req.body.daq_mode,
-            pcap_capture: !!req.body.pcap_capture,
-            pcap_dir: req.body.pcap_dir,
-            snort_args: req.body.snort_args
-        });
-        await cfg.save();
-        
-        if (systemProcess) systemProcess.kill('SIGHUP'); // reload on change
-        
-        // For API requests, return JSON
-        if (req.xhr || req.headers.accept.includes('application/json')) {
-            return res.json(cfg);
+
+        // Process each field from the request body
+        for (const [key, value] of Object.entries(req.body)) {
+            // Skip _id field if present
+            if (key === '_id') continue;
+            
+            // Handle special cases
+            if (key === 'rule_paths' || key === 'custom_rules') {
+                // Arrays are already processed in the client
+                cfg[key] = value;
+                console.log(`Updated ${key}:`, cfg[key]);
+                continue;
+            }
+            
+            // For all other fields, assign directly
+            cfg[key] = value;
+            console.log(`Updated ${key}:`, cfg[key]);
         }
         
-        // For form submissions, redirect back to settings page with success message
+        console.log("Saving updated configuration");
+        await cfg.save();
+        
+        // Rest of the function remains the same
+        if (req.xhr || req.headers.accept?.includes('application/json')) {
+            return res.json({
+                success: true,
+                message: "Settings saved successfully",
+                config: cfg
+            });
+        }
+        
         req.flash('success', 'Settings saved successfully');
         res.redirect('/settings');
     } catch(err) {
+        console.error("Error saving config:", err);
         handleConfigError(res, err);
     }
 });
@@ -191,32 +210,5 @@ function handleConfigError(res, error) {
     res.status(500).json({ error: 'Server error' });
 }
 
-// Initialize configuration and start Snort
-async function initializeConfig() {
-    try {
-        const cfg = await SystemConfig.getConfig();
-        console.log('System configuration initialized:', cfg);
-        // Ensure a valid configuration file path using default if necessary
-        const snortConfig = (cfg.snort_config && cfg.snort_config !== "undefined")
-                            ? cfg.snort_config : "/etc/snort/snort.lua";
-        const script = path.join(__dirname, '..', '..', 'snort.py');
-        const validModes = ['snort', 'ads', 'both'];
-        const mode = (cfg.mode && validModes.includes(cfg.mode)) ? cfg.mode : 'snort';
-        const args = [
-            '--interface', cfg.snort_interface,
-            '--config', snortConfig,
-            '--mode', mode,
-            '--ads-mode', cfg.ads_mode,
-            '--mongo-uri', cfg.mongo_uri,
-            '--db-name', cfg.db_name,
-            // …etc push the rest of cfg.* only if set…
-        ];
-        spawn('python3', [ script, ...args ], { env: process.env, stdio: 'inherit' });
-        console.log('Snort started with args:', args);
-    } catch (err) {
-        console.error('Config initialization failed:', err);
-    }
-}
-initializeConfig();
 
 module.exports = router;
